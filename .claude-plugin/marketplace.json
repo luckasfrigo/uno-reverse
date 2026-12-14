@@ -1,6 +1,11 @@
 {
   "name": "uno-reverse",
-  "owner": { "name": "Luckas Frigo" },
+  "owner": {
+    "name": "Luckas Frigo"
+  },
+  "metadata": {
+    "description": "The uno-reverse skill: Claude does your to-dos with subagents."
+  },
   "plugins": [
     {
       "name": "uno-reverse",
