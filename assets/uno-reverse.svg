@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360" width="240" height="360" role="img" aria-label="A red reverse card">
+  <defs>
+    <path id="arrow" d="M-42,-10 L8,-10 L8,-24 L42,0 L8,24 L8,10 L-42,10 Z"/>
+    <path id="mini" d="M-42,-10 L8,-10 L8,-24 L42,0 L8,24 L8,10 L-42,10 Z" transform="scale(0.32)"/>
+  </defs>
+  <rect x="0" y="0" width="240" height="360" rx="20" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="12" y="12" width="216" height="336" rx="14" fill="#d72600"/>
+  <ellipse cx="120" cy="180" rx="76" ry="132" transform="rotate(30 120 180)" fill="#ffffff"/>
+  <g fill="#d72600" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round">
+    <use href="#arrow" transform="translate(116 156) rotate(-45)"/>
+    <use href="#arrow" transform="translate(124 204) rotate(135)"/>
+  </g>
+  <g fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round">
+    <g transform="translate(40 44)">
+      <use href="#mini" transform="translate(-1 -8) rotate(-45)"/>
+      <use href="#mini" transform="translate(1 8) rotate(135)"/>
+    </g>
+    <g transform="translate(200 316) rotate(180)">
+      <use href="#mini" transform="translate(-1 -8) rotate(-45)"/>
+      <use href="#mini" transform="translate(1 8) rotate(135)"/>
+    </g>
+  </g>
+</svg>

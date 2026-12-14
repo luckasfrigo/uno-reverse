@@ -1,5 +1,9 @@
 # uno-reverse
 
+<p align="center">
+  <img src="assets/uno-reverse.svg" alt="A red reverse card" width="160">
+</p>
+
 A Claude Code skill. Whenever Claude is about to tell you to do something ("review
 this PR", "run the tests", "approve the merge"), it sorts the task into a category
 (`review`, `run`, `approve`, `publish`, …) and checks how you want that kind of task
