@@ -1,0 +1,11 @@
+{
+  "name": "uno-reverse",
+  "owner": { "name": "Luckas Frigo" },
+  "plugins": [
+    {
+      "name": "uno-reverse",
+      "source": "./",
+      "description": "Claude never hands you a to-do: whatever it would tell you to do, it hires a subagent to do instead."
+    }
+  ]
+}

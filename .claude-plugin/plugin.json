@@ -1,0 +1,7 @@
+{
+  "name": "uno-reverse",
+  "version": "0.1.0",
+  "description": "Claude never hands you a to-do: whatever it would tell you to do, it hires a subagent to do instead.",
+  "author": { "name": "Luckas Frigo" },
+  "license": "MIT"
+}
