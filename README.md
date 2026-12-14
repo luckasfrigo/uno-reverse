@@ -20,10 +20,10 @@ Decisions that are yours, logins, 2FA and secrets always come back to you.
 
 ## Install
 
-As a plugin, from this checkout:
+As a plugin:
 
 ```sh
-claude plugin marketplace add /path/to/uno-reverse
+claude plugin marketplace add luckasfrigo/uno-reverse
 claude plugin install uno-reverse@uno-reverse
 ```
 
