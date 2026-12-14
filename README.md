@@ -1,11 +1,18 @@
 # uno-reverse
 
-A Claude Code skill. Whenever Claude is about to tell you to do something ("run the
-tests", "check the logs", "install this"), it hires a subagent to do it instead and
-tells you what happened.
+A Claude Code skill. Whenever Claude is about to tell you to do something ("review
+this PR", "run the tests", "approve the merge"), it sorts the task into a category
+(`review`, `run`, `approve`, `publish`, …) and checks how you want that kind of task
+handled in this project:
 
-You still get asked for what only you can do: decisions, interactive logins, secrets,
-and confirmation before anything destructive or outward-facing.
+- **do**: it hires a subagent to do it and tells you what happened.
+- **tell**: it lists it for you under "For you:".
+
+The first time a category comes up in a project, it asks you once and remembers.
+Answers live in `~/.claude/uno-reverse/<project path>.md`, one line per category,
+shared by the repository's worktrees. Say "from now on, just do deploys" to change one.
+
+Decisions that are yours, logins, 2FA and secrets always come back to you.
 
 ## Install
 
