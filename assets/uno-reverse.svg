@@ -1,23 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360" width="240" height="360" role="img" aria-label="A red reverse card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360" width="240" height="360" role="img" aria-label="A multicolor reverse card">
   <defs>
     <path id="arrow" d="M-42,-10 L8,-10 L8,-24 L42,0 L8,24 L8,10 L-42,10 Z"/>
-    <path id="mini" d="M-42,-10 L8,-10 L8,-24 L42,0 L8,24 L8,10 L-42,10 Z" transform="scale(0.32)"/>
+    <path id="mini" d="M-42,-10 L8,-10 L8,-24 L42,0 L8,24 L8,10 L-42,10 Z" transform="scale(0.36)"/>
+    <clipPath id="oval">
+      <ellipse cx="120" cy="180" rx="68" ry="128" transform="rotate(30 120 180)"/>
+    </clipPath>
+    <g id="pair">
+      <use href="#arrow" transform="translate(116 156) rotate(-45)"/>
+      <use href="#arrow" transform="translate(124 204) rotate(135)"/>
+    </g>
+    <g id="minipair">
+      <use href="#mini" transform="translate(-1 -9) rotate(-45)"/>
+      <use href="#mini" transform="translate(1 9) rotate(135)"/>
+    </g>
   </defs>
-  <rect x="0" y="0" width="240" height="360" rx="20" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
-  <rect x="12" y="12" width="216" height="336" rx="14" fill="#d72600"/>
-  <ellipse cx="120" cy="180" rx="76" ry="132" transform="rotate(30 120 180)" fill="#ffffff"/>
-  <g fill="#d72600" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round">
-    <use href="#arrow" transform="translate(116 156) rotate(-45)"/>
-    <use href="#arrow" transform="translate(124 204) rotate(135)"/>
+  <rect x="0" y="0" width="240" height="360" rx="20" fill="#ffffff" stroke="#d0d0d0" stroke-width="2"/>
+  <rect x="12" y="12" width="216" height="336" rx="14" fill="#1f1f1f"/>
+  <ellipse cx="120" cy="180" rx="76" ry="136" transform="rotate(30 120 180)" fill="#ffffff"/>
+  <g clip-path="url(#oval)">
+    <polygon points="120,180 -100,180 -100,-100 281,-100" fill="#e53a2c"/>
+    <polygon points="120,180 281,-100 400,-100 400,180" fill="#1e8fe1"/>
+    <polygon points="120,180 400,180 400,460 -41,460" fill="#3fa63b"/>
+    <polygon points="120,180 -41,460 -100,460 -100,180" fill="#f6d80f"/>
   </g>
-  <g fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round">
-    <g transform="translate(40 44)">
-      <use href="#mini" transform="translate(-1 -8) rotate(-45)"/>
-      <use href="#mini" transform="translate(1 8) rotate(135)"/>
-    </g>
-    <g transform="translate(200 316) rotate(180)">
-      <use href="#mini" transform="translate(-1 -8) rotate(-45)"/>
-      <use href="#mini" transform="translate(1 8) rotate(135)"/>
-    </g>
+  <use href="#pair" transform="translate(5 5)" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+  <use href="#pair" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#ffffff">
+    <use href="#minipair" transform="translate(44 48)"/>
+    <use href="#minipair" transform="translate(196 312) rotate(180)"/>
   </g>
 </svg>

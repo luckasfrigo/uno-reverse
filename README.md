@@ -1,7 +1,7 @@
 # uno-reverse
 
 <p align="center">
-  <img src="assets/uno-reverse.svg" alt="A red reverse card" width="160">
+  <img src="assets/uno-reverse.svg" alt="A multicolor reverse card" width="160">
 </p>
 
 A Claude Code skill. Whenever Claude is about to tell you to do something ("review
